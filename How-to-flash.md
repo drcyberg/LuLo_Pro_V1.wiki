@@ -5,7 +5,8 @@
 1. Associate with Router Access Point
 2. In a browser, load: http://192.168.0.1/
 3. Username/password: admin/(none)
-4. In web admin interface: Administration / Upload Firmware, browse to sysupgrade image, apply, flash will fail with a message: `Not a valid firmware. *** Warning: "/var/tmpFW" has corrupted data!`
+4. In web admin interface: Administration / Upload Firmware, browse to sysupgrade image, apply, flash will fail with a message:
+- `Not a valid firmware. *** Warning: "/var/tmpFW" has corrupted data!`
 5. Telnet to 192.168.0.1, drops you into a root shell with no credentials
 6. `# cd /var`
 7. `# mtd_write -r write tmpFW mtd4`
