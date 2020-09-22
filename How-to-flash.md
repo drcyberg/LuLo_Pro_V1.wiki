@@ -1,5 +1,8 @@
 # How to flash
 
+### Important (Maintenance mode):
+Before connect a LAN cable from PC to the Router (TFTP mode), You must decrease Ethernet link speed to 10Mb/s, because You don't know upload correct the firmware to the Chip (Message: `###error, try again!!!###`).
+
 ### From Chip Module firmware:
 
 1. Associate with Router Access Point
