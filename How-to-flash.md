@@ -6,7 +6,7 @@ Before connect a LAN cable from PC to the Router (TFTP mode), You must decrease 
 ### From Chip Module firmware:
 
 1. Associate with Router Access Point
-2. In a browser, load: http://192.168.0.1/
+2. In a browser, load: `http://192.168.0.1/`
 3. Username/password: admin/(none)
 4. In web admin interface: Administration / Upload Firmware, browse to sysupgrade image, apply, flash will fail with a message:
 - `Not a valid firmware. *** Warning: "/var/tmpFW" has corrupted data!`
